@@ -1,0 +1,15 @@
+com\mycompany\bodyfit01\servlet\AdminUsersServlet.class
+com\mycompany\bodyfit01\model\CityTransfer.class
+com\mycompany\bodyfit01\servlet\AdminLogoutServlet.class
+com\mycompany\bodyfit01\resources\JakartaEE11Resource.class
+com\mycompany\bodyfit01\dao\AdminDAO.class
+com\mycompany\bodyfit01\filter\AdminAuthFilter.class
+com\mycompany\bodyfit01\JakartaRestConfiguration.class
+com\mycompany\bodyfit01\dummy\DummyEntity.class
+com\mycompany\bodyfit01\servlet\MembershipServlet.class
+com\mycompany\bodyfit01\servlet\AdminLoginServlet.class
+com\mycompany\bodyfit01\util\DBConnection.class
+com\mycompany\bodyfit01\dao\ReportDAO.class
+com\mycompany\bodyfit01\model\MembershipRequest.class
+com\mycompany\bodyfit01\servlet\AdminServlet.class
+com\mycompany\bodyfit01\util\DBListener.class
